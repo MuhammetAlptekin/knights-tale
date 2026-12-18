@@ -1,4 +1,4 @@
-# KNIGHT’S TALE – Profesyonel ve Detaylı README.md Hazırlama
+# KNIGHT’S TALE 
 
 Mevcut `README.md` dosyasını baştan sona yeniden düzenle. Amacım, KNIGHT’S TALE projesini GitHub üzerinde tanıtan, teknik detaylarını açıklayan, kod örnekleri içeren ve profesyonel görünen kapsamlı bir README hazırlamak.
 
